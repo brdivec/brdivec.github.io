@@ -157,3 +157,4 @@ openx.com, 562174952, RESELLER, 6a698e2ec38604c6
 outbrain.com, 0073fa86cff719c752763d2c3ee52c8f00, RESELLER
 insticator.com, cadff748-965f-4393-a76e-a8f902512bad, RESELLER, b3511ffcafb23a32
 vungle.com, 6a56467e9ef99bc872e55cb3, DIRECT, c107d686becd2d77
+ironsrc.com, 541893, DIRECT
